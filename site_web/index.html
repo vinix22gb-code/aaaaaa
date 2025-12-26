@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#1a1a1a">
+    <meta name="description" content="XRC Activator - Ative funções no PC via Web">
+    <title>XRC Activator</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🚀 XRC Activator</h1>
+            <p class="subtitle">Ative funções no PC via Web - Sem Logs</p>
+        </header>
+
+        <div class="card">
+            <h2>Selecione a função:</h2>
+            <select id="commandSelect" class="select">
+                <option value="hd">HD-Player - Ativar</option>
+                <option value="1">Opção 1 - Enable 1</option>
+                <option value="2">Opção 2 - Enable 2</option>
+                <option value="3">Opção 3 - Enable 3</option>
+                <option value="6">Opção 6 - Enable 6</option>
+                <option value="20">Opção 20 - Enable 20</option>
+                <option value="21">Opção 21 - Enable 21</option>
+                <option value="22">Opção 22 - Enable 22</option>
+                <option value="all">Todas as Opções - All</option>
+            </select>
+        </div>
+
+        <div class="card">
+            <button id="activateBtn" class="btn-primary">
+                🚀 Ativar no PC
+            </button>
+        </div>
+
+        <div id="status" class="status"></div>
+
+        <div class="card info">
+            <h3>📱 Como usar:</h3>
+            <ol>
+                <li>Selecione a função acima</li>
+                <li>Clique em "Ativar no PC"</li>
+                <li>O PC detectará e ativará automaticamente</li>
+            </ol>
+            <p class="note">✅ Zero logs - Usa APIs NT nativas</p>
+        </div>
+
+        <div class="card warning">
+            <h3>⚠️ Requisitos:</h3>
+            <ul>
+                <li>PC com programa XRC rodando</li>
+                <li>Mesma rede local (ou configurar IP)</li>
+                <li>Porta 8080 aberta (ou configurar)</li>
+            </ul>
+        </div>
+
+        <div class="card" id="connectionStatus" style="display:none;">
+            <h3>🔌 Status da Conexão:</h3>
+            <p id="connectionText">Verificando...</p>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
+
